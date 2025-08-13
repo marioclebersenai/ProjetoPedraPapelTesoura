@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="ProjetoListaUm.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#1e202d"
+    Shell.NavBarIsVisible="False">
+
+    <Grid
+        Padding="15"
+        ColumnDefinitions="*,*"
+        ColumnSpacing="10"
+        RowDefinitions="*,*,*,Auto"
+        RowSpacing="10">
+        <Image
+            Grid.Row="0"
+            Grid.Column="0"
+            Grid.ColumnSpan="2"
+            Source="casa.png" />
+        <Border
+            Grid.Row="1"
+            Grid.Column="0"
+            Background="#292941"
+            Stroke="Transparent"
+            StrokeShape="RoundRectangle 25">
+            <VerticalStackLayout Spacing="5" VerticalOptions="Center">
+                <Image HeightRequest="100" Source="lamp.png" />
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="25"
+                    HorizontalTextAlignment="Center"
+                    Text="Living Room"
+                    TextColor="#FFF" />
+                <Button
+                    Padding="0"
+                    BackgroundColor="#695ba9"
+                    CornerRadius="20"
+                    FontSize="20"
+                    Text="ON"
+                    WidthRequest="100" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Border
+            Grid.Row="1"
+            Grid.Column="1"
+            Background="#292941"
+            Stroke="Transparent"
+            StrokeShape="RoundRectangle 25">
+            <VerticalStackLayout Spacing="5" VerticalOptions="Center">
+
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="65"
+                    HorizontalTextAlignment="Center"
+                    Text="72°"
+                    TextColor="#FFF" />
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="30"
+                    HorizontalTextAlignment="Center"
+                    Text="Thermostat"
+                    TextColor="#FFF" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Border
+            Grid.Row="2"
+            Grid.Column="0"
+            Background="#292941"
+            Stroke="Transparent"
+            StrokeShape="RoundRectangle 25">
+            <VerticalStackLayout Spacing="5" VerticalOptions="Center">
+                <Image HeightRequest="100" Source="play.png" />
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="25"
+                    HorizontalTextAlignment="Center"
+                    Text="PLAYING"
+                    TextColor="#FFF" />
+                <Button
+                    Padding="0"
+                    BackgroundColor="#695ba9"
+                    CornerRadius="20"
+                    FontSize="20"
+                    Text="ON"
+                    WidthRequest="120" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Border
+            Grid.Row="2"
+            Grid.Column="1"
+            Background="#292941"
+            Stroke="Transparent"
+            StrokeShape="RoundRectangle 25">
+            <VerticalStackLayout Spacing="5" VerticalOptions="Center">
+                <Image HeightRequest="100" Source="cadeado.png" />
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="25"
+                    HorizontalTextAlignment="Center"
+                    Text="Front Door"
+                    TextColor="#FFF" />
+                <Button
+                    Padding="0"
+                    BackgroundColor="#695ba9"
+                    CornerRadius="20"
+                    FontSize="20"
+                    Text="UNLOCKED"
+                    WidthRequest="120" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Border
+            Grid.Row="3"
+            Grid.ColumnSpan="2"
+            HeightRequest="80">
+            <HorizontalStackLayout>
+
+                <Image HeightRequest="60" Source="temperatura.png" />
+
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="25"
+                    Text="Indoor 29.6°"
+                    TextColor="#FFF"
+                    VerticalTextAlignment="Center" />
+
+                <Image
+                    Margin="20,0,0,0"
+                    HeightRequest="60"
+                    Source="umidade.png" />
+
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="25"
+                    Text="52%"
+                    TextColor="#FFF"
+                    VerticalTextAlignment="Center" />
+            </HorizontalStackLayout>
+        </Border>
+    </Grid>
+
+</ContentPage>

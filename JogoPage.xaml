@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="ProjetoListaUm.JogoPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="JogoPage"
+    BackgroundColor="#d2f2fe"
+    Shell.NavBarIsVisible="False">
+    <VerticalStackLayout>
+        <Label
+            FontAttributes="Bold"
+            FontSize="50"
+            HorizontalOptions="Center"
+            Text="ROCK,"
+            TextColor="#09235e"
+            VerticalOptions="Center" />
+        <Label
+            FontAttributes="Bold"
+            FontSize="50"
+            HorizontalOptions="Center"
+            Text="PAPER,"
+            TextColor="#09235e"
+            VerticalOptions="Center" />
+        <Label
+            FontAttributes="Bold"
+            FontSize="50"
+            HorizontalOptions="Center"
+            Text="SCISSORS"
+            TextColor="#09235e"
+            VerticalOptions="Center" />
+
+        <HorizontalStackLayout Margin="0,30,0,0" HorizontalOptions="Center">
+            <Border
+                BackgroundColor="#feb442"
+                HeightRequest="160"
+                StrokeShape="RoundRectangle 15"
+                WidthRequest="160">
+                <Image x:Name="PlayerImage" Source="lamp.png" />
+
+            </Border>
+
+            <Border
+                BackgroundColor="#0a2560"
+                HeightRequest="60"
+                StrokeShape="Ellipse"
+                WidthRequest="60">
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="30"
+                    HorizontalOptions="Center"
+                    Text="VS"
+                    TextColor="#FFF"
+                    VerticalOptions="Center" />
+            </Border>
+            <Border
+                BackgroundColor="#ec4c3a"
+                HeightRequest="160"
+                StrokeShape="RoundRectangle 15"
+                WidthRequest="160">
+                <Image x:Name="SystemImage" Source="lamp.png" />
+
+            </Border>
+
+        </HorizontalStackLayout>
+
+        <StackLayout Padding="40,0" Orientation="Horizontal">
+            <Label
+                FontAttributes="Bold"
+                FontSize="30"
+                HorizontalOptions="StartAndExpand"
+                Text="YOU"
+                TextColor="#0d2565" />
+
+            <Label
+                FontAttributes="Bold"
+                FontSize="30"
+                Text="SYSTEM"
+                TextColor="#0d2565" />
+        </StackLayout>
+
+        <HorizontalStackLayout
+            Margin="0,30,0,0"
+            HorizontalOptions="Center"
+            Spacing="20">
+            <Border
+                BackgroundColor="#44213b"
+                HeightRequest="130"
+                StrokeShape="RoundRectangle 20"
+                WidthRequest="130">
+
+                <Label
+                    x:Name="PontuacaoPlayerLabel"
+                    FontAttributes="Bold"
+                    FontSize="90"
+                    HorizontalOptions="Center"
+                    Text="0"
+                    TextColor="#FFF" />
+            </Border>
+
+            <Border
+                BackgroundColor="#44213b"
+                HeightRequest="130"
+                StrokeShape="RoundRectangle 20"
+                WidthRequest="130">
+
+                <Label
+                    x:Name="PontuacaoSystemLabel"
+                    FontAttributes="Bold"
+                    FontSize="90"
+                    HorizontalOptions="Center"
+                    Text="0"
+                    TextColor="#FFF" />
+            </Border>
+        </HorizontalStackLayout>
+
+        <Label
+            x:Name="ResultadoLabel"
+            FontSize="18"
+            HorizontalOptions="Center"
+            Text="Faça sua escolha para começar!!!"
+            TextColor="#0a2560" />
+
+        <HorizontalStackLayout
+            Margin="0,30,0,0"
+            HorizontalOptions="Center"
+            Spacing="20">
+            <ImageButton
+                x:Name="PedraButton"
+                Padding="10"
+                BackgroundColor="#1976d2"
+                CornerRadius="10"
+                HeightRequest="80"
+                Source="pedra.png"
+                WidthRequest="80" 
+                Clicked="OnPlayerEscolhaClicked"
+                CommandParameter="Pedra"
+                />
+
+            <ImageButton
+                x:Name="PapelButton"
+                Padding="10"
+                BackgroundColor="#1976d2"
+                CornerRadius="10"
+                HeightRequest="80"
+                Source="papel.png"
+                WidthRequest="80" 
+                Clicked="OnPlayerEscolhaClicked"
+                CommandParameter="Papel"
+                />
+
+            <ImageButton
+                x:Name="TesouraButton"
+                Padding="10"
+                BackgroundColor="#1976d2"
+                CornerRadius="10"
+                HeightRequest="80"
+                Source="tesoura.png"
+                WidthRequest="80" 
+                Clicked="OnPlayerEscolhaClicked"
+                CommandParameter="Tesoura"
+                />
+
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
